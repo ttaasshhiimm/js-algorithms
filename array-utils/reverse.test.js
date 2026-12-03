@@ -1,6 +1,6 @@
 import { describe, test, expect } from "bun:test";
 import { reverse } from "./reverse";
-import { len } from "../array-utils/len";
+import { len } from "./len";
 
 describe("Тесты своего метода reverse для массивов p8-l3", () => {
   test("Должна перевернуть массив из нечётного числа элементов: reverse([1, 2, 3]) → [3, 2, 1]", () => {

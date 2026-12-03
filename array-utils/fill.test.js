@@ -1,6 +1,6 @@
 import { describe, test, expect } from "bun:test";
 import { fill } from "./fill";
-import { len } from "../array-utils/len";
+import { len } from "./len";
 
 describe("Тесты своего метода fill для массивов p8-l2", () => {
   test("Должна заполнить весь массив: fill([1, 2, 3], 0) → массив [0, 0, 0]", () => {

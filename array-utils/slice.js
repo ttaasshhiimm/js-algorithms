@@ -1,5 +1,5 @@
-import { checkIndexArray } from "../array-utils/helpers/checkIndexArray";
-import { len } from "../array-utils/len";
+import { checkIndexArray } from "./helpers/checkIndexArray";
+import { len } from "./len";
 
 /**
  * Копирует часть массива в новый массив.

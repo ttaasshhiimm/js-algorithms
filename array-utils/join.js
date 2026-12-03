@@ -1,5 +1,5 @@
-import { len } from "../array-utils/len";
-import { checkStringArray } from "../array-utils/helpers/checkStringArray";
+import { len } from "./len";
+import { checkStringArray } from "./helpers/checkStringArray";
 
 export function join(arr, separator = ",") {
   const length = len(arr);

@@ -1,4 +1,4 @@
-import { len } from "../array-utils/len";
+import { len } from "./len";
 
 /**
  * Переворачивает массив на месте (in-place).

@@ -1,6 +1,6 @@
 import { describe, test, expect } from "bun:test";
 import { join } from "./join";
-import { len } from "../array-utils/len";
+import { len } from "./len";
 
 describe("Тесты своего метода join для массивов p8-l6", () => {
   test("Должна склеить с разделителем по умолчанию (запятая): join([1, 2, 3]) → '1,2,3'", () => {

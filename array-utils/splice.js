@@ -1,4 +1,4 @@
-import { len } from "../array-utils/len";
+import { len } from "./len";
 
 /**
  * Удаляет и/или вставляет элементы в исходный массив.

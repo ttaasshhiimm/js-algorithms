@@ -1,6 +1,6 @@
 import { describe, test, expect } from "bun:test";
 import { concat } from "./concat";
-import { len } from "../array-utils/len";
+import { len } from "./len";
 
 describe("Тесты своего метода concat для массивов p8-l4", () => {
   test("Должна объединить два непустых массива: concat([1, 2], [3, 4]) → [1, 2, 3, 4]", () => {

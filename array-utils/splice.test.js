@@ -1,6 +1,6 @@
 import { describe, test, expect } from "bun:test";
 import { splice } from "./splice";
-import { len } from "../array-utils/len";
+import { len } from "./len";
 
 describe("Тесты своего метода splice для массивов p8-l7", () => {
   test("Должна удалить элемент из середины: splice([1, 2, 3, 4], 1, 2) → вернуть [2, 3], массив [1, 4]", () => {

@@ -1,4 +1,4 @@
-import { len } from "../array-utils/len";
+import { len } from "./len";
 
 /**
  * Объединяет два массива в новый массив (не мутирует исходные).

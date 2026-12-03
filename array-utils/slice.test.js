@@ -1,6 +1,6 @@
 import {describe,test,expect} from 'bun:test';
 import { slice } from './slice';
-import { len } from '../array-utils/len';
+import { len } from './len';
 
 
 describe("Тесты своего метода slice для массивов p8-l5", () => {
