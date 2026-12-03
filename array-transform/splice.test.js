@@ -87,4 +87,52 @@ describe("Тесты своего метода splice для массивов p8
     expect(() => splice("hello", 1, 2)).toThrow(TypeError);
   });
 
+  test("Должна вставить элементы на место удалённых: splice([1, 2, 3], 1, 1, 'a', 'b') → вернуть [2], массив [1, 'a', 'b', 3]", () => {
+    const array = [1, 2, 3];
+    const result = splice(array, 1, 1, 'a','b');
+    expect(result).toEqual([2]);
+    expect(len(result)).toEqual(1);
+    expect(array).toEqual([1, 'a', 'b', 3]);
+  });
+
+  test("Должна вставить элементы без удаления: splice([1, 2, 3], 1, 0, 'x') → вернуть [], массив [1, 'x', 2, 3]", () => {
+    const array = [1, 2, 3];
+    const result = splice(array, 1, 0, 'x');
+    expect(result).toEqual([]);
+    expect(len(result)).toEqual(0);
+    expect(array).toEqual([1, 'x', 2, 3]);
+  });
+
+  test("Должна вставить в начало: splice([2, 3], 0, 0, 0, 1) → вернуть [], массив [0, 1, 2, 3]", () => {
+    const array = [2, 3];
+    const result = splice(array, 0, 0, 0, 1);
+    expect(result).toEqual([]);
+    expect(len(result)).toEqual(0);
+    expect(array).toEqual([0, 1, 2, 3]);
+  });
+
+  test("Должна вставить в конец: splice([1, 2], 2, 0, 3, 4) → вернуть [], массив [1, 2, 3, 4]", () => {
+    const array = [1, 2];
+    const result = splice(array, 2, 0, 3, 4);
+    expect(result).toEqual([]);
+    expect(len(result)).toEqual(0);
+    expect(array).toEqual([1, 2, 3, 4]);
+  });
+
+  test("Должна вставить по отрицательному start: splice([1, 2, 3], -1, 0, 'x') → вернуть [], массив [1, 2, 'x', 3]", () => {
+    const array = [1, 2,3];
+    const result = splice(array, -1, 0, 'x');
+    expect(result).toEqual([]);
+    expect(len(result)).toEqual(0);
+    expect(array).toEqual([1, 2, 'x', 3]);
+  });
+
+  test("Должна заменить элементы: splice([1, 2, 3], 0, 2, 'a') → вернуть [1, 2], массив ['a', 3]", () => {
+    const array = [1, 2,3];
+    const result = splice(array, 0, 2, 'a');
+    expect(result).toEqual([1,2]);
+    expect(len(result)).toEqual(2);
+    expect(array).toEqual(['a',3]);
+  });
+
 });
