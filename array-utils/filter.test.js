@@ -27,8 +27,8 @@ describe("Тесты своего метода filter(arr, callback) для ма
     const arr = [1, 2, 3];
     const result = filter(arr, () => true);
 
-    expect(result !== arr).toBe(true);
-    expect(arr).toEqual([1, 2, 3]);
+    expect(result !== arr).toBe(true);  
+    expect(arr).toEqual([1, 2, 3]);       
   });
 
   test("Должна вернуть пустой массив для пустого исходного: filter([], fn) → []", () => {
