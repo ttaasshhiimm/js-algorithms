@@ -13,6 +13,7 @@ import { checkArray } from "./helpers/checkArray";
  */
 
 export function forEach(arr, callback) {
+  
   checkArray(arr);
 
   if (typeof callback !== "function") {

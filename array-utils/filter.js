@@ -28,6 +28,7 @@ import { push } from "./push";
  */
 
 export function filter(arr, callback) {
+  
   checkArray(arr);
 
   if (typeof callback !== "function") {
