@@ -1,5 +1,5 @@
-import { checkArray } from "./helpers/checkArray"
-import { checkIndexArray } from "./helpers/checkIndexArray";
+import { checkArray } from "../helpers/checkArray"
+import { checkIndexArray } from "../helpers/checkIndexArray";
 import { len } from "./len";
 
 /**

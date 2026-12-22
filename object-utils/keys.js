@@ -1,5 +1,5 @@
 import { push } from "../array-utils/push";
-import { checkObject } from "../helpers/checkObjecl";
+import { checkObject } from "../helpers/checkObject";
 
 /**
  * Возвращает массив собственных перечисляемых ключей объекта.

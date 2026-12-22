@@ -1,5 +1,5 @@
 import { len } from "./len";
-import { checkIndexArray } from "./helpers/checkIndexArray";
+import { checkIndexArray } from "../helpers/checkIndexArray";
 
 /**
  * Заполняет массив (или его часть) указанным значением.

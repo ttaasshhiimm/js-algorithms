@@ -1,4 +1,4 @@
-import { checkIndexArray } from "./helpers/checkIndexArray";
+import { checkIndexArray } from "../helpers/checkIndexArray";
 import { len } from "./len";
 
 /**

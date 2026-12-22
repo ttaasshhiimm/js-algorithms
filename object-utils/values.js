@@ -1,4 +1,4 @@
-import { checkObject } from "../helpers/checkObjecl";
+import { checkObject } from "../helpers/checkObject";
 import { push } from "../array-utils/push";
 
 /**

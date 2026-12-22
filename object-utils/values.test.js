@@ -33,10 +33,10 @@ describe("Тесты своего метода values(obj) для объекто
   test("Унаследованные свойства не должны попадать в результат (добавь свойство в Object.prototype перед вызовом и удали после — для чистоты теста).", () => {
     const obj = { x: 10 };
     Object.prototype.test = "я унаследованное";
-    delete Object.prototype.test;
     const result = values(obj);
     expect(result).toEqual([10]);
     expect(obj).toEqual({ x: 10 });
+    delete Object.prototype.test;
   });
 
   test("Должна выбросить TypeError если obj равен null", () => {

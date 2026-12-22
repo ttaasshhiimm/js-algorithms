@@ -19,7 +19,9 @@ export function len(array) {
 
   let count = 0;
   for (const i in array) {
-    count++;
+    if (array.hasOwnProperty(i)) {
+      count++;
+    }
   }
   return count;
 }
