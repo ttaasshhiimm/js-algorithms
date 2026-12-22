@@ -1,4 +1,4 @@
-import { checkArray } from "./helpers/checkArray";
+import { checkArray } from "../helpers/checkArray";
 
 /**
  * Возвращает количество элементов в массиве.
