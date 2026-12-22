@@ -1,5 +1,7 @@
 import { checkObject } from "../helpers/checkObject";
+import { keys } from "./keys";
 import { push } from "../array-utils/push";
+import { len } from "../array-utils/len";
 
 /**
  * Возвращает массив пар [ключ, значение] собственных перечисляемых свойств объекта.
@@ -25,15 +27,15 @@ import { push } from "../array-utils/push";
  * entries([10, 20]);         // [["0", 10], ["1", 20]]
  * entries(null);             // TypeError
  */
-
 export function entries(obj) {
   checkObject(obj);
+
+  const objKeys = keys(obj);
   const arr = [];
 
-  for (const key in obj) {
-    if (obj.hasOwnProperty(key)) {
-      push(arr, [key, obj[key]]);
-    }
+  for (let i = 0; i < len(objKeys); i++) {
+    const key = objKeys[i];
+    push(arr, [key, obj[key]]);
   }
 
   return arr;
