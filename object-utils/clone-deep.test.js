@@ -84,7 +84,5 @@ describe("Тесты своего метода cloneDeep(value) для объе�
     const result = cloneDeep(value);
     expect(result).toEqual(undefined);
     expect(value).toEqual(undefined);
-  });
-
-  
+  });  
 });
