@@ -149,6 +149,56 @@ for (const key in obj) console.log(key);
 3. Порядок?	Целые — по возрастанию, строковые — в порядке добавления
 4. hasOwnProperty?	Да, всегда — защита от прототипа, стандарт
 
+## Как сделать копию массива чтобы были разные массива разные ссылки
+
+Deep copy
+
+ 
+# structuredClone(value);
+
+const original = {
+  name: 'Анна',
+  scores: [5, 4, 5],
+  address: { city: 'Москва' },
+};
+
+const deep = structuredClone(original); 
+
+# Рекурсия
+
+ if (value !== null && typeof value === "object") {
+    const copy = {};
+    for (const key in value) {
+      if (value.hasOwnProperty(key)) {
+        copy[key] = cloneDeep(value[key]);   // ← рекурсия
+      }
+    }
+    return copy;
+  }
 
 
+
+const arr = [1,2,3];
+const copy = [...arr];
+
+1.Shallow copy 
+
+const original = {
+  name: 'Анна',
+  scores: [5, 4, 5],
+  address: { city: 'Москва' },
+};
+
+const shallow = { ...original };   // ← shallow copy
+
+## Различие оператора SPREAD от деструктуризации 
+🎯 Ключевое различие (запомни)
+Синтаксис	Где	Что делает	Название
+const { name } = obj	слева от =	разбирает на переменные	деструктуризация
+const copy = { ...obj }	справа от =	распаковывает в новый объект	spread
+const [a, b] = arr	слева от =	разбирает массив	деструктуризация
+const copy = [...arr]	справа от =	распаковывает массив	spread
+Правило: слева от = — деструктуризация (разбор), справа — spread (распаковка).
+
+console.log(typeof null);   // "object"  ← историческая ошибка JS
 
