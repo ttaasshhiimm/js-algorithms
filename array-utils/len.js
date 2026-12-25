@@ -1,4 +1,4 @@
-import { checkArray } from "./helpers/checkArray";
+import { checkArray } from "../helpers/checkArray";
 
 /**
  * Возвращает количество элементов в массиве.
@@ -19,7 +19,9 @@ export function len(array) {
 
   let count = 0;
   for (const i in array) {
-    count++;
+    if (array.hasOwnProperty(i)) {
+      count++;
+    }
   }
   return count;
 }

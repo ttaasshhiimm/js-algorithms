@@ -1,4 +1,4 @@
-import { checkArray } from "./helpers/checkArray";
+import { checkArray } from "../helpers/checkArray";
 import { len } from "./len";
 import { push } from "./push";
 
