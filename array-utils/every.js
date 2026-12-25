@@ -14,7 +14,6 @@ import { checkArray } from "./helpers/checkArray";
  * @throws {TypeError} если arr не массив или callback не функция
  */
 export function every(arr, callback) {
-  
   checkArray(arr);
 
   if (typeof callback !== "function") {
