@@ -1,5 +1,5 @@
 import { len } from "./len";
-import { checkArray } from "./helpers/checkArray";
+import { checkArray } from "../helpers/checkArray";
 
 /**
  * Проверяет, удовлетворяют ли ВСЕ элементы массива условию callback.

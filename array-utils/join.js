@@ -1,5 +1,5 @@
 import { len } from "./len";
-import { checkStringArray } from "./helpers/checkStringArray";
+import { checkStringArray } from "../helpers/checkStringArray";
 
 /**
  * Склеивает элементы массива в строку через разделитель.
