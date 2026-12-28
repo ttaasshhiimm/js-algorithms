@@ -25,8 +25,12 @@
 export function cloneDeep(value) {
 
   if (Array.isArray(value)) {
-    return [...value];
-  } else if (value !== null && typeof value === "object") {
+  const copy = [];
+  for (let i = 0; i < len(value); i++) {
+    push(copy, cloneDeep(value[i])); 
+  }
+  return copy;
+} else if (value !== null && typeof value === "object") {
     const copy = {};
     for (const key in value) {
       if (value.hasOwnProperty(key)) {

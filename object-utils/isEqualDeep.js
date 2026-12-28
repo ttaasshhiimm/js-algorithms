@@ -30,7 +30,7 @@ import { keys } from "./keys";
  */
 export function isEqualDeep(first, second) {
   
-  if (first === second) {
+  if (first !== first && second !== second) {
     return true;
   }
 
